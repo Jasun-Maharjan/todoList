@@ -1,0 +1,89 @@
+*{
+    margin: 0;
+    padding: 0;
+    font-family: 'Poppins',sans-serif;
+}
+.container{
+    min-height: 100vh;
+    width: 100%;
+    background: linear-gradient(90deg,rgba(29, 50, 61, 1) 0%, rgba(87, 171, 199, 1) 51%, rgba(41, 171, 115, 1) 100%);;
+    padding: 10px;
+}
+.todoList{
+    max-width: 540px;
+    background-color: #fff;
+    width: 100%;
+    margin: 50px auto 5px;
+    padding: 40px 30px 70px;
+    border-radius: 10px;
+    min-height: 540px;
+}
+.todoList h2{
+    text-align: center;
+    padding-bottom: 20px;
+}
+.addRow{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    background: #ffffff;
+    border: 3px solid #3F72AF;
+    border-radius: 30px;
+    padding-left: 20px;
+    margin-bottom: 20px;
+}
+.addRow input{
+    border:none;
+    outline: none;
+}
+.addRow button{
+    border: none;
+    outline: none;
+    background: #3F72AF;
+    color:#fff;
+    padding: 8px 32px;
+    border-radius: 40px;
+    font-size: 16px;
+    cursor: pointer;
+}
+.TODOs li{
+    user-select: none;
+    list-style: none;
+    padding: 12px 8px 12px 50px;
+    cursor: pointer;
+    position: relative;
+    font-size: 17px;
+}
+.TODOs li::before{
+    content: '';
+    position: absolute;
+    height: 20px;
+    width: 20px;
+    border-radius: 50%;
+    background-image: url(images/unchecked.png);
+    background-position: center;
+    background-size: cover;
+    top: 12px;
+    left: 8px;
+}
+.TODOs li.checked{
+    color:#555;
+    text-decoration: line-through;
+}
+.TODOs li.checked::before{
+    background-image: url(images/checked.png);
+}
+.TODOs li span{
+    position: absolute;
+    right: 0;
+    top: 5px;
+    width: 40px;
+    height: 40px;
+    font-size: 22px;
+    color: #555;
+    line-height: 40px;
+    text-align: center;;
+}
+.TODOs li span:hover{
+    background: #edeef0;
+}
